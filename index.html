@@ -10,10 +10,11 @@
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <h1 id="name">SPATIAL AR</h1>
+  <!-- Hidden on screen, so the 3D area gets the space. Screen readers still read the model's name. -->
+  <h1 id="name" class="visually-hidden">SPATIAL AR</h1>
   <main id="stage"></main>
   <p id="message" role="status"></p>
-  <p>No AR on your device? You can still view the model here and drag to turn it. On an iPhone, try Safari for AR.</p>
+  <p>AR works in Safari on iPhone and in Chrome on Android.</p>
   <p><small><a href="third-party-licenses.txt">Licences</a></small></p>
 
   <!-- app.js shows the text for the AR mode that the device uses. -->

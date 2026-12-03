@@ -8,7 +8,8 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
-  padding: 1rem;
+  /* No side margin: the 3D area goes edge to edge. The text under it keeps one. */
+  padding: 0 0 0.5rem;
   background: #f4f4f1;
   color: #1d2326;
   font: 1rem/1.5 system-ui, sans-serif;
@@ -22,6 +23,20 @@ h2 {
 
 p {
   margin: 0.5rem 0 0;
+}
+
+body > p {
+  padding: 0 1rem;
+}
+
+/* Read by screen readers, not shown. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 #message:empty {
