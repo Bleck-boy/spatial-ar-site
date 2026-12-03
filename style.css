@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 1rem;
+  background: #f4f4f1;
+  color: #1d2326;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0.5rem 0 0;
+}
+
+#message:empty {
+  display: none;
+}
+
+/* Keeps the prompt hidden in browsers too old for dialogs. */
+dialog:not([open]) {
+  display: none;
+}
+
+dialog {
+  max-width: min(26rem, 100% - 2rem);
+}
+
+dialog button {
+  min-height: 2.75rem;
+  margin: 1rem 0.5rem 0 0;
+  padding: 0 1rem;
+  font: inherit;
+}
+
+#stage {
+  display: flex;
+  flex: 1;
+}
+
+/* Mid gray, so a white model's lit and shaded faces both stand out. */
+model-viewer {
+  flex: 1;
+  width: 100%;
+  height: auto;
+  min-height: 20rem;
+  background: #808080;
+}

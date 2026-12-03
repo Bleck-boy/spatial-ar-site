@@ -1,0 +1,24 @@
+{
+  "default": "outdoor-gym",
+  "ar": { "modes": "scene-viewer quick-look" },
+  "models": [
+    {
+      "id": "outdoor-gym",
+      "name": "Outdoor gym",
+      "file": "models/outdoor-gym-5bdeb27a.glb",
+      "alt": "A model of an outdoor gym, 0.5 m long"
+    },
+    {
+      "id": "box",
+      "name": "Test box",
+      "file": "models/box.glb",
+      "alt": "A plain box, 0.4 m wide"
+    },
+    {
+      "id": "textured",
+      "name": "Textured cylinder",
+      "file": "models/textured.glb",
+      "alt": "A checkered cylinder with a metal top, 0.4 m tall"
+    }
+  ]
+}
