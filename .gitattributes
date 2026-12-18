@@ -1,0 +1,3 @@
+# Store every file exactly as it was exported, so the host serves
+# the same bytes and sizes as the export listed.
+* -text

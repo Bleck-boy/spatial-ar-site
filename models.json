@@ -1,5 +1,7 @@
 {
+  "version": 1,
   "default": "outdoor-gym",
+  "layer": "layers/gym.json",
   "ar": { "modes": "scene-viewer quick-look" },
   "models": [
     {
